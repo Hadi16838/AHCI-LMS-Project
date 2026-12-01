@@ -1,0 +1,47 @@
+{
+  "evidence_source": "Team-supplied aggregate pilot feedback relayed by the group on 26 November 2026; no individual recordings or raw time/error observations supplied.",
+  "original_target": 20,
+  "reported_pilot_participants": 6,
+  "preferred_version_b": {
+    "count": 5,
+    "denominator": 6
+  },
+  "not_reported_as_preferring_version_b": 1,
+  "reported_cognitive_load": {
+    "version": "B",
+    "rating_scale_max": 10,
+    "counts": {
+      "1": 2,
+      "2": 3,
+      "3": 1
+    },
+    "notes": "Confirmed scale 1 (low) to 10 (maximum); reported for Version B. No matched Version A ratings were supplied."
+  },
+  "reported_calendar_ease": {
+    "reported_percent": 75,
+    "respondent_count": null,
+    "easy_count": null,
+    "notes": "Approximate 75% group-reported ease indicator. Exact denominator/count and individual 1–5 ratings were not supplied; no individual ratings or mean were inferred."
+  },
+  "reported_planner_usefulness": {
+    "mean": 9.5,
+    "maximum": 10,
+    "notes": "Group-reported average 9.5/10; individual responses and specific denominator were not supplied."
+  },
+  "improvement": "Integrate an LLM to build a study plan automatically according to student-selected priorities and the time available.",
+  "missing_measures": [
+    "individual trial recordings",
+    "task correctness by version",
+    "completion times",
+    "off-target navigation counts",
+    "matched Version A effort",
+    "confirmed counterbalanced order"
+  ],
+  "interpretation": "Informal aggregate pilot evidence; do not infer population results, create individual responses, or treat software checks as human trials.",
+  "computed_descriptives": {
+    "preference_b_percent": 83.3,
+    "cognitive_load_raw_mean": 1.83,
+    "cognitive_load_raw_median": 2.0,
+    "cognitive_load_total": 6
+  }
+}

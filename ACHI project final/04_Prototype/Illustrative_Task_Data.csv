@@ -1,0 +1,8 @@
+"id","course","title","type","date","time","status","effort","format","instructions","assessment","attachment","file"
+"OVERDUE","DAA","Practice assignment","Assignment","2026-11-22","23:59","Not submitted","60","PDF","Solve the scheduling and complexity questions. Show the algorithm steps and final answers.","","practice_questions.pdf","DAA_Practice.pdf"
+"SOCKET","CN","Socket programming assignment","Assignment","2026-11-24","23:59","In progress","120","ZIP","Implement a TCP client and server. Include source files, a short README with run instructions, and one labelled test screenshot.","","socket_brief.pdf","CN_Socket_Programming.zip"
+"QUIZ","DAA","DAA quiz","Quiz","2026-11-25","10:00","Not started","120","","","30 minutes · short questions and problem solving","",""
+"TBW","TBW","TBW report","Assignment","2026-11-26","23:59","Submitted","0","PDF","Write a structured technical report with a summary, findings and references.","","report_template.pdf","TBW_Report.pdf"
+"EXAM","CA","CA exam","Exam / paper","2026-11-27","09:00","Preparing","240","","","90 minutes · written problems","",""
+"MILESTONE","AHCI","AHCI prototype milestone","Project","2026-11-29","23:59","In progress","180","PDF with Figma link","Prepare the clickable interface, annotate its main screens and include the Figma prototype link in a PDF.","","milestone_checklist.pdf","AHCI_Milestone.pdf"
+"CDN","CN","CN Mini CDN project","Project","2026-12-03","23:59","In progress","360","ZIP","Submit source code, configuration notes, README and a short test report. Include evidence of a content request.","","cdn_project_brief.pdf","CN_Mini_CDN.zip"

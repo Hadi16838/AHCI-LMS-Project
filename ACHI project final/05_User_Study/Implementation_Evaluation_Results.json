@@ -1,0 +1,403 @@
+{
+  "method": "Deterministic software tests of working-model source and event handlers; no human participants or reaction-time measurements.",
+  "passed": 20,
+  "total": 20,
+  "results": [
+    {
+      "id": "TC01",
+      "category": "Data and visibility",
+      "scenario": "Initial unfinished academic work",
+      "expected": "6 pending records",
+      "observed": "6 records",
+      "status": "PASS"
+    },
+    {
+      "id": "TC02",
+      "category": "Data and visibility",
+      "scenario": "23–29 November inclusive",
+      "expected": "Exactly four unfinished tasks",
+      "observed": "SOCKET, QUIZ, EXAM, MILESTONE",
+      "status": "PASS"
+    },
+    {
+      "id": "TC03",
+      "category": "Data and visibility",
+      "scenario": "Separate overdue work",
+      "expected": "DAA practice is the only overdue task",
+      "observed": "OVERDUE · 22 Nov 23:59",
+      "status": "PASS"
+    },
+    {
+      "id": "TC04",
+      "category": "Data and visibility",
+      "scenario": "Following-week project and submitted TBW report",
+      "expected": "CDN is pending outside this week; TBW appears only in completed",
+      "observed": "CDN next week; TBW completed",
+      "status": "PASS"
+    },
+    {
+      "id": "TC05",
+      "category": "Data and visibility",
+      "scenario": "DAA quiz marked Ready",
+      "expected": "Remains upcoming and effective preparation effort becomes zero",
+      "observed": "Ready · upcoming · 0h",
+      "status": "PASS"
+    },
+    {
+      "id": "TC06",
+      "category": "Navigation and recovery",
+      "scenario": "Course filter CN",
+      "expected": "Socket assignment and Mini CDN project",
+      "observed": "2 matching rows",
+      "status": "PASS"
+    },
+    {
+      "id": "TC07",
+      "category": "Navigation and recovery",
+      "scenario": "Combined CN + Quiz, planner close, filter reset",
+      "expected": "Empty message; closing planner preserves zero; reset restores six",
+      "observed": "0 → preserve 0 → reset 6",
+      "status": "PASS"
+    },
+    {
+      "id": "TC08",
+      "category": "Navigation and recovery",
+      "scenario": "Search title and full course name",
+      "expected": "Socket only by title; two CN records by course",
+      "observed": "1/2 matches",
+      "status": "PASS"
+    },
+    {
+      "id": "TC09",
+      "category": "Navigation and recovery",
+      "scenario": "Sort by deadline and remaining effort",
+      "expected": "Overdue first by deadline; CDN first by effort",
+      "observed": "OVERDUE / CDN",
+      "status": "PASS"
+    },
+    {
+      "id": "TC10",
+      "category": "Navigation and recovery",
+      "scenario": "Primary course-menu route to task details (A)",
+      "expected": "3 user selections for each designated route",
+      "observed": "A: 3 selections to each detail",
+      "status": "PASS"
+    },
+    {
+      "id": "TC11",
+      "category": "Navigation and recovery",
+      "scenario": "Primary dashboard route (B)",
+      "expected": "Both tasks reachable in 1 selection; overdue deadline visible at entry",
+      "observed": "B: 1 selection to each detail",
+      "status": "PASS"
+    },
+    {
+      "id": "TC12",
+      "category": "Submission and feedback",
+      "scenario": "Select sample, review, confirm and receipt",
+      "expected": "CN filename in receipt; pending total becomes 5; completed total becomes 2",
+      "observed": "Receipt; 6→5 pending; 1→2 completed",
+      "status": "PASS"
+    },
+    {
+      "id": "TC13",
+      "category": "Submission and feedback",
+      "scenario": "Repeat the submission or submit an assessment",
+      "expected": "Duplicate and quiz submission both rejected",
+      "observed": "Both invalid submissions rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "TC14",
+      "category": "Study planning",
+      "scenario": "Full-week capacity, schedule feasibility and breaks",
+      "expected": "12 work hours scheduled within 22 available hours, no overlaps or late sessions",
+      "observed": "720/720 study min; 1320 available min; 11 breaks",
+      "status": "PASS"
+    },
+    {
+      "id": "TC15",
+      "category": "Study planning",
+      "scenario": "Insufficient time preset",
+      "expected": "9h required, 5h available; explicit warning and unfinished work",
+      "observed": "9h / 5h; 255 min planned; 285 min unscheduled",
+      "status": "PASS"
+    },
+    {
+      "id": "TC16",
+      "category": "Study planning",
+      "scenario": "One-hour availability",
+      "expected": "No more than 60 minutes scheduled",
+      "observed": "60 study min of 720 required",
+      "status": "PASS"
+    },
+    {
+      "id": "TC17",
+      "category": "Study planning",
+      "scenario": "Next-week CN Mini CDN plan",
+      "expected": "6-hour project placed into available blocks before deadline",
+      "observed": "360 min scheduled; no later than 3 Dec",
+      "status": "PASS"
+    },
+    {
+      "id": "TC18",
+      "category": "Study planning",
+      "scenario": "Preview, then explicit accept",
+      "expected": "Preview not accepted; calendar reports accepted with 12 study sessions",
+      "observed": "No sessions before acceptance; 12 after",
+      "status": "PASS"
+    },
+    {
+      "id": "TC19",
+      "category": "Study planning",
+      "scenario": "Invalid then valid move, fixed deadline, daily reminder",
+      "expected": "Unavailable move blocked; valid move saved with original deadline; reminder pauses",
+      "observed": "Conflict blocked; alternate slot saved; reminder paused",
+      "status": "PASS"
+    },
+    {
+      "id": "TC20",
+      "category": "Recorder validation",
+      "scenario": "Seven scripted recorder trials and final feedback export",
+      "expected": "7 records with correct order/scoring; JSON export exists; no human data retained",
+      "observed": "7/7 scoring checks passed; test export discarded",
+      "status": "PASS"
+    }
+  ],
+  "navigation_selections": {
+    "A_OVERDUE": 3,
+    "A_SOCKET": 3,
+    "B_OVERDUE": 1,
+    "B_SOCKET": 1
+  },
+  "week": {
+    "required_minutes": 720,
+    "available_minutes": 1320,
+    "scheduled_minutes": 720,
+    "break_minutes": 165,
+    "slots": [
+      {
+        "id": "s1",
+        "taskId": "OVERDUE",
+        "date": "2026-11-23",
+        "start": 960,
+        "end": 1020,
+        "kind": "study",
+        "done": false,
+        "reason": "Past deadline; address unfinished work."
+      },
+      {
+        "id": "s2",
+        "date": "2026-11-23",
+        "start": 1020,
+        "end": 1035,
+        "kind": "break"
+      },
+      {
+        "id": "s3",
+        "taskId": "SOCKET",
+        "date": "2026-11-23",
+        "start": 1035,
+        "end": 1095,
+        "kind": "study",
+        "done": false,
+        "reason": "Due 24 Nov; divide remaining effort into study blocks."
+      },
+      {
+        "id": "s4",
+        "date": "2026-11-23",
+        "start": 1095,
+        "end": 1110,
+        "kind": "break"
+      },
+      {
+        "id": "s5",
+        "taskId": "SOCKET",
+        "date": "2026-11-23",
+        "start": 1110,
+        "end": 1170,
+        "kind": "study",
+        "done": false,
+        "reason": "Due 24 Nov; divide remaining effort into study blocks."
+      },
+      {
+        "id": "s6",
+        "date": "2026-11-23",
+        "start": 1170,
+        "end": 1185,
+        "kind": "break"
+      },
+      {
+        "id": "s7",
+        "taskId": "QUIZ",
+        "date": "2026-11-24",
+        "start": 1020,
+        "end": 1080,
+        "kind": "study",
+        "done": false,
+        "reason": "Revision before the fixed assessment."
+      },
+      {
+        "id": "s8",
+        "date": "2026-11-24",
+        "start": 1080,
+        "end": 1095,
+        "kind": "break"
+      },
+      {
+        "id": "s9",
+        "taskId": "QUIZ",
+        "date": "2026-11-24",
+        "start": 1095,
+        "end": 1155,
+        "kind": "study",
+        "done": false,
+        "reason": "Revision before the fixed assessment."
+      },
+      {
+        "id": "s10",
+        "date": "2026-11-24",
+        "start": 1155,
+        "end": 1170,
+        "kind": "break"
+      },
+      {
+        "id": "s11",
+        "taskId": "EXAM",
+        "date": "2026-11-24",
+        "start": 1170,
+        "end": 1230,
+        "kind": "study",
+        "done": false,
+        "reason": "Revision before the fixed assessment."
+      },
+      {
+        "id": "s12",
+        "date": "2026-11-24",
+        "start": 1230,
+        "end": 1245,
+        "kind": "break"
+      },
+      {
+        "id": "s13",
+        "taskId": "EXAM",
+        "date": "2026-11-25",
+        "start": 1020,
+        "end": 1080,
+        "kind": "study",
+        "done": false,
+        "reason": "Revision before the fixed assessment."
+      },
+      {
+        "id": "s14",
+        "date": "2026-11-25",
+        "start": 1080,
+        "end": 1095,
+        "kind": "break"
+      },
+      {
+        "id": "s15",
+        "taskId": "EXAM",
+        "date": "2026-11-25",
+        "start": 1095,
+        "end": 1155,
+        "kind": "study",
+        "done": false,
+        "reason": "Revision before the fixed assessment."
+      },
+      {
+        "id": "s16",
+        "date": "2026-11-25",
+        "start": 1155,
+        "end": 1170,
+        "kind": "break"
+      },
+      {
+        "id": "s17",
+        "taskId": "EXAM",
+        "date": "2026-11-26",
+        "start": 960,
+        "end": 1020,
+        "kind": "study",
+        "done": false,
+        "reason": "Revision before the fixed assessment."
+      },
+      {
+        "id": "s18",
+        "date": "2026-11-26",
+        "start": 1020,
+        "end": 1035,
+        "kind": "break"
+      },
+      {
+        "id": "s19",
+        "taskId": "MILESTONE",
+        "date": "2026-11-27",
+        "start": 960,
+        "end": 1020,
+        "kind": "study",
+        "done": false,
+        "reason": "Due 29 Nov; divide remaining effort into study blocks."
+      },
+      {
+        "id": "s20",
+        "date": "2026-11-27",
+        "start": 1020,
+        "end": 1035,
+        "kind": "break"
+      },
+      {
+        "id": "s21",
+        "taskId": "MILESTONE",
+        "date": "2026-11-28",
+        "start": 840,
+        "end": 900,
+        "kind": "study",
+        "done": false,
+        "reason": "Due 29 Nov; divide remaining effort into study blocks."
+      },
+      {
+        "id": "s22",
+        "date": "2026-11-28",
+        "start": 900,
+        "end": 915,
+        "kind": "break"
+      },
+      {
+        "id": "s23",
+        "taskId": "MILESTONE",
+        "date": "2026-11-29",
+        "start": 900,
+        "end": 960,
+        "kind": "study",
+        "done": false,
+        "reason": "Due 29 Nov; divide remaining effort into study blocks."
+      }
+    ]
+  },
+  "limited": {
+    "required_minutes": 540,
+    "available_minutes": 300,
+    "scheduled_minutes": 255,
+    "unmet": [
+      {
+        "taskId": "SOCKET",
+        "minutes": 15
+      },
+      {
+        "taskId": "EXAM",
+        "minutes": 120
+      },
+      {
+        "taskId": "MILESTONE",
+        "minutes": 150
+      }
+    ]
+  },
+  "move": {
+    "task": "OVERDUE",
+    "from": "2026-11-23 16:00",
+    "to": "2026-11-26 17:15",
+    "deadline": "2026-11-22 23:59"
+  }
+}
